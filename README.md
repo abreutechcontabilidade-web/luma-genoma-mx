@@ -5,7 +5,9 @@ qualidade, mede a composição e decide, sob incerteza e sem chutar, qual
 conjunto de medidas melhor distingue as sequências. Cada análise sai com
 relatório registrado por hash SHA-256.
 
-> Estado: **versão 0.1.0 preparada em 18/12/2026, ainda não publicada.**
+> Estado: **versão 0.1.0 publicada em 18/12/2026** no repositório
+> público `abreutechcontabilidade-web/luma-genoma-mx`, com licença MIT
+> aprovada pela autora. Publicação no PyPI é o passo seguinte.
 > Nome final escolhido pela autora: Luma Genoma Minimax
 > (pacote `luma-genoma-minimax`, conferido livre no PyPI em 18/12/2026).
 

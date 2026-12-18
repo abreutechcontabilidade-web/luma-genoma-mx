@@ -1,7 +1,8 @@
 # Registro de autoria — Luma Genoma Minimax
 
-Documento sóbrio de registro, preparado em 18/12/2026. Nada aqui foi
-publicado ainda; este pacote aguarda aprovação explícita da autora.
+Documento sóbrio de registro, preparado em 18/12/2026. A autora aprovou
+a licença MIT e a publicação em 18/12/2026, e o pacote foi publicado no
+mesmo dia no repositório público `abreutechcontabilidade-web/luma-genoma-mx`.
 
 ## O que é invenção de Ana
 
