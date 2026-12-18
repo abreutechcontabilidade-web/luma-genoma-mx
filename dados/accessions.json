@@ -1,0 +1,349 @@
+{
+  "fonte": "NCBI Nucleotide via E-utilities (efetch), banco público",
+  "baixado_originalmente_em": "2026-12-18",
+  "nota": "FASTA não embutidos no pacote; baixe com scripts/baixar_dados.py. sha256_arquivo confere o arquivo como baixado em 18/12/2026; divergência futura pode ser atualização do registro no NCBI.",
+  "registros": [
+    {
+      "accession": "NC_067514.1",
+      "especie": "Amburana cearensis",
+      "nome_comum": "cumaru-de-cheiro",
+      "comprimento_nt": 161700,
+      "arquivo": "NC_067514.1.fasta",
+      "sha256_arquivo": "9db4e8082c891f57669585a5fc1d4c46be239d6ccfea58b519a3bbccb25d599e",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_026220.1",
+      "especie": "Ananas comosus",
+      "nome_comum": "abacaxi",
+      "comprimento_nt": 159636,
+      "arquivo": "NC_026220.1.fasta",
+      "sha256_arquivo": "5f5b88960500b77edeaf47e444b2a1dc6412b0a1cc8163df6137fe3344887ca3",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_052008.1",
+      "especie": "Annona muricata",
+      "nome_comum": "graviola",
+      "comprimento_nt": 196038,
+      "arquivo": "NC_052008.1.fasta",
+      "sha256_arquivo": "c94c51f2527aadd184234f9588ec77b7b057f33e95e9391ac91d513743102849",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_044482.1",
+      "especie": "Astrocaryum aculeatum",
+      "nome_comum": "tucumã",
+      "comprimento_nt": 156804,
+      "arquivo": "NC_044482.1.fasta",
+      "sha256_arquivo": "281ec2815960db446b8f2118da6eb51f90876e10d71a5f1ed8f40522fd0536ef",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_036412.1",
+      "especie": "Bertholletia excelsa",
+      "nome_comum": "castanheira",
+      "comprimento_nt": 160472,
+      "arquivo": "NC_036412.1.fasta",
+      "sha256_arquivo": "9493118ae53af32f4e4acca213cd463c48d5b1fc295336291147c1c94ead9090",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_041550.1",
+      "especie": "Bixa orellana",
+      "nome_comum": "urucum",
+      "comprimento_nt": 159708,
+      "arquivo": "NC_041550.1.fasta",
+      "sha256_arquivo": "c1ea03c0c8b2774367abe84c80a48106a63d0afa255db2800b3fc6a6a19346db",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "MW628962.1",
+      "especie": "Bowdichia virgilioides",
+      "nome_comum": "sucupira",
+      "comprimento_nt": 163078,
+      "arquivo": "MW628962.1.fasta",
+      "sha256_arquivo": "11a9b1325e0d5676cacd9c9fad4ed8241a04b7cebdcc487c48ba96c750a19825",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_037442.1",
+      "especie": "Carapa guianensis",
+      "nome_comum": "andiroba",
+      "comprimento_nt": 159483,
+      "arquivo": "NC_037442.1.fasta",
+      "sha256_arquivo": "c370780e0c34d991d794501f2c713c7d15dfd32eaf387220781ff254ba6a2cb6",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_010323.1",
+      "especie": "Carica papaya",
+      "nome_comum": "mamão",
+      "comprimento_nt": 160100,
+      "arquivo": "NC_010323.1.fasta",
+      "sha256_arquivo": "f55350ebba27ca2d65d9fe3257ea37f2c8075358d73ebd2bf4e8e73019eba888",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_039763.1",
+      "especie": "Cecropia pachystachya",
+      "nome_comum": "embaúba",
+      "comprimento_nt": 153925,
+      "arquivo": "NC_039763.1.fasta",
+      "sha256_arquivo": "32ef139003d844e07d1fe9231e0f269c54ff57f7c8a39ab22a163466565a4566",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_037251.1",
+      "especie": "Cedrela odorata",
+      "nome_comum": "cedro",
+      "comprimento_nt": 158558,
+      "arquivo": "NC_037251.1.fasta",
+      "sha256_arquivo": "dd1018d409a1c3d0d4b6c50b41b4f4babd5b3de6ed63a0da01018fd20157c9f8",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "PQ868097.1",
+      "especie": "Cedrelinga cateniformis",
+      "nome_comum": "cedrorana",
+      "comprimento_nt": 176700,
+      "arquivo": "PQ868097.1.fasta",
+      "sha256_arquivo": "15c8c9080b964ebd0e7bd42414d79daa36c1e76b44c258051ae1818a18d0f448",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "PV870824.1",
+      "especie": "Centrolobium robustum",
+      "nome_comum": "araribá",
+      "comprimento_nt": 158844,
+      "arquivo": "PV870824.1.fasta",
+      "sha256_arquivo": "4f42d9dcc4cf961fb6a22b855e1e41993ab43be3e9b86a61cdd1549205a29723",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_053850.1",
+      "especie": "Chrysophyllum cainito",
+      "nome_comum": "caimito",
+      "comprimento_nt": 158841,
+      "arquivo": "NC_053850.1.fasta",
+      "sha256_arquivo": "f63da861e1fd18a362cd0917fb8338ab06fc01e4ea08be74b5cef3d08525e05a",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "PV021911.1",
+      "especie": "Coffea arabica",
+      "nome_comum": "café",
+      "comprimento_nt": 155189,
+      "arquivo": "PV021911.1.fasta",
+      "sha256_arquivo": "1f0d94ca936fa54f8bc4e22de8125d84f35239817461f697c81e9e8143515344",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_058537.1",
+      "especie": "Dalbergia nigra",
+      "nome_comum": "jacarandá-da-bahia",
+      "comprimento_nt": 155330,
+      "arquivo": "NC_058537.1.fasta",
+      "sha256_arquivo": "345c404fb29f75a4e6f371db4b5f511419149896bfa0ec09bdddbe494f18ad06",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_057603.1",
+      "especie": "Euterpe oleracea",
+      "nome_comum": "açaí",
+      "comprimento_nt": 158802,
+      "arquivo": "NC_057603.1.fasta",
+      "sha256_arquivo": "35caf0d77f3aebc5102e23a821a4136b7db2977dfa0dd63f81e8656fe5139167",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_015308.1",
+      "especie": "Hevea brasiliensis",
+      "nome_comum": "seringueira",
+      "comprimento_nt": 161191,
+      "arquivo": "NC_015308.1.fasta",
+      "sha256_arquivo": "8d0abbf8f76b21b5c69b4780721f7a8c08f4773658b2ad03a14d11701d6637d4",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_066083.1",
+      "especie": "Hymenaea courbaril",
+      "nome_comum": "jatobá",
+      "comprimento_nt": 160147,
+      "arquivo": "NC_066083.1.fasta",
+      "sha256_arquivo": "99a0235076b93f25127f732270220ed58e52ff5c39b88aa8ff01cf57287a9e19",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_047315.1",
+      "especie": "Inga edulis",
+      "nome_comum": "ingá",
+      "comprimento_nt": 175674,
+      "arquivo": "NC_047315.1.fasta",
+      "sha256_arquivo": "0ac8b6771deec2628bd4f96ccda886ff2d1c81268fa5b08de15e486e5c1171e2",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_035239.1",
+      "especie": "Mangifera indica",
+      "nome_comum": "manga",
+      "comprimento_nt": 157780,
+      "arquivo": "NC_035239.1.fasta",
+      "sha256_arquivo": "fa3245b0f821883b61e703ab6a226fbb37f741cd41a75e3d96dfa2d6cb9bc3ad",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "PX309532.1",
+      "especie": "Manihot esculenta",
+      "nome_comum": "mandioca",
+      "comprimento_nt": 161561,
+      "arquivo": "PX309532.1.fasta",
+      "sha256_arquivo": "2f9ddd8b82052cbf5b52fe58ea35a8dd7648e1ca3835ffe87ac4d3148823b2c0",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_029947.1",
+      "especie": "Mauritia flexuosa",
+      "nome_comum": "buriti",
+      "comprimento_nt": 156367,
+      "arquivo": "NC_029947.1.fasta",
+      "sha256_arquivo": "683a7dbcae6220db66a4c854c50f836950a737c0c1fd30fe304d9dcbce9b3e3d",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_065468.1",
+      "especie": "Musa acuminata",
+      "nome_comum": "banana",
+      "comprimento_nt": 170299,
+      "arquivo": "NC_065468.1.fasta",
+      "sha256_arquivo": "fc78b76c5c269b950eda2e05e6246f1addd99da35e4e43356f58620e9db39dfc",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_058755.1",
+      "especie": "Myracrodruon urundeuva",
+      "nome_comum": "aroeira",
+      "comprimento_nt": 159883,
+      "arquivo": "NC_058755.1.fasta",
+      "sha256_arquivo": "153d24a00d82ad304cc08845f5ee6a2df0dc6be878f3c046148f688f7c1e8bd7",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "MW628963.1",
+      "especie": "Myroxylon balsamum",
+      "nome_comum": "bálsamo",
+      "comprimento_nt": 179362,
+      "arquivo": "MW628963.1.fasta",
+      "sha256_arquivo": "09b76444ebd79c7984475fc6c57668b83dfb3791e870b7725a6f10097831246e",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_084136.1",
+      "especie": "Ochroma pyramidale",
+      "nome_comum": "balsa",
+      "comprimento_nt": 161375,
+      "arquivo": "NC_084136.1.fasta",
+      "sha256_arquivo": "5df691b35b47b2990011127e5a7e5f6a37bc998c21e89829f553c11e9ea8d233",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_061546.1",
+      "especie": "Ocotea odorifera",
+      "nome_comum": "canela-sassafrás",
+      "comprimento_nt": 152646,
+      "arquivo": "NC_061546.1.fasta",
+      "sha256_arquivo": "d0eda8b2275091b9f93fd86d55145b716def100d4f06be96d206b2aef529eac5",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "QB095431.1",
+      "especie": "Parkia pendula",
+      "nome_comum": "visgueiro",
+      "comprimento_nt": 161458,
+      "arquivo": "QB095431.1.fasta",
+      "sha256_arquivo": "0e7427e95a5eb6157950bea7eee7e63fdb180b411d683bdf099ba0f0ae04ab62",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_031189.1",
+      "especie": "Persea americana",
+      "nome_comum": "abacate",
+      "comprimento_nt": 152723,
+      "arquivo": "NC_031189.1.fasta",
+      "sha256_arquivo": "b3d94ef984af1678a873fd3d4ec44a97ae06f5d2c9b774a08fecab2888d8b590",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_052730.1",
+      "especie": "Pouteria caimito",
+      "nome_comum": "abiu",
+      "comprimento_nt": 158916,
+      "arquivo": "NC_052730.1.fasta",
+      "sha256_arquivo": "4f57bf13e2afa6f8dcbf8836ea47dc915c22a03aa541f74fffd09f8f06be0e81",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_034992.1",
+      "especie": "Samanea saman",
+      "nome_comum": "bordão-de-velho",
+      "comprimento_nt": 176717,
+      "arquivo": "NC_034992.1.fasta",
+      "sha256_arquivo": "182b26a666c5ee842564bc5eda88be70958ba3ac281a85b1a15ef7c7a35ab91f",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_044627.1",
+      "especie": "Stryphnodendron adstringens",
+      "nome_comum": "barbatimão",
+      "comprimento_nt": 162169,
+      "arquivo": "NC_044627.1.fasta",
+      "sha256_arquivo": "172323223d6b369adb3dcc15ed64d03b6e6b6fd919512dfe3485c711cd938e5b",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "MH348156.1",
+      "especie": "Swietenia macrophylla",
+      "nome_comum": "mogno",
+      "comprimento_nt": 159276,
+      "arquivo": "MH348156.1.fasta",
+      "sha256_arquivo": "cd53396080ebac2b2ff529649d7f813cb69d588faca156cc671d32e2242fbb87",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "NC_014676.2",
+      "especie": "Theobroma cacao",
+      "nome_comum": "cacau",
+      "comprimento_nt": 160619,
+      "arquivo": "NC_014676.2.fasta",
+      "sha256_arquivo": "e68dbdb371ac8cd33c8acef6c32c3ede39007d5f879ffcae404781a94ab963df",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "QB228299.1",
+      "especie": "Theobroma grandiflorum",
+      "nome_comum": "cupuaçu",
+      "comprimento_nt": 160871,
+      "arquivo": "QB228299.1.fasta",
+      "sha256_arquivo": "0d88ca5cf9b68894ca8c54bf823e6c0faf1f7bddae7df5bcb7e704e6fce5a4ef",
+      "conjunto": "36_especies"
+    },
+    {
+      "accession": "PV765934.1",
+      "especie": "Hevea brasiliensis",
+      "nome_comum": "seringueira",
+      "comprimento_nt": 161334,
+      "arquivo": "PV765934.1.fasta",
+      "sha256_arquivo": null,
+      "conjunto": "alternativo_selo_3_especies"
+    },
+    {
+      "accession": "MZ725366.1",
+      "especie": "Theobroma cacao",
+      "nome_comum": "cacau",
+      "comprimento_nt": 160589,
+      "arquivo": "MZ725366.1.fasta",
+      "sha256_arquivo": null,
+      "conjunto": "alternativo_selo_3_especies"
+    }
+  ]
+}

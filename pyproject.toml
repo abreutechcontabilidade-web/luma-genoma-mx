@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Nome final escolhido pela autora em 18/12/2026: Luma Genoma Minimax.
+# Conferido livre no PyPI na mesma data (luma-genoma-minimax retornou 404).
+# Licença MIT aprovada pela autora em 18/12/2026; publicado no GitHub na mesma data.
+name = "luma-genoma-minimax"
+version = "0.1.0"
+description = "Motor de genoma minimax: zbit fareja a qualidade da sequência, minimax decide sob incerteza sem chutar, relatório registrado com hash."
+readme = "README.md"
+requires-python = ">=3.9"
+# Zero dependências: só biblioteca padrão do Python.
+dependencies = []
+authors = [
+    { name = "Ana" },
+]
+keywords = ["genoma", "fasta", "minimax", "cloroplasto", "amazonia", "zbit"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+license = { text = "MIT" }
+
+[project.scripts]
+luma-genoma-minimax = "luma_genoma_minimax.motor:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,120 @@
+{
+  "motor": "Motor de Genoma Minimax (evolução do MinimaxBioEngine de Ana)",
+  "essencia": "zbit fareja -> minimax decide sob incerteza -> registro com hash",
+  "procedencia_arquivos": [
+    {
+      "arquivo": "NC_036412.1.fasta",
+      "sha256_arquivo": "9493118ae53af32f4e4acca213cd463c48d5b1fc295336291147c1c94ead9090",
+      "bytes": 162850
+    },
+    {
+      "arquivo": "PV765934.1.fasta",
+      "sha256_arquivo": "e27057c1ead56a0581124fd1abf9944f5493022b80df073c68844ebd28f48d6f",
+      "bytes": 163714
+    },
+    {
+      "arquivo": "MZ725366.1.fasta",
+      "sha256_arquivo": "d5a93b8a3e5fc6f7e7f2c6df585fae5b2491afe4ef1b4b0f07fbdbef775aa8e1",
+      "bytes": 162961
+    }
+  ],
+  "sequencias": [
+    {
+      "id": "NC_036412.1",
+      "descricao": "Bertholletia excelsa voucher NY:Mori25637 chloroplast, complete genome",
+      "comprimento": 160472,
+      "gc_pct": 36.4263,
+      "entropia": 1.946028,
+      "gaps_n_pct": 0.0,
+      "ambiguas_pct": 0.0,
+      "atg_count": 2713,
+      "orf_simples": 378,
+      "caracteres_invalidos": {},
+      "total_invalidos": 0,
+      "qualidade_zbit": "verde",
+      "qualidade_motivo": "sem inválidos, gaps e ambiguidades dentro do limite",
+      "arquivo_origem": "NC_036412.1.fasta"
+    },
+    {
+      "id": "PV765934.1",
+      "descricao": "Hevea brasiliensis isolate RRIM600_2 plastid, complete genome",
+      "comprimento": 161334,
+      "gc_pct": 35.7122,
+      "entropia": 1.940251,
+      "gaps_n_pct": 0.0,
+      "ambiguas_pct": 0.0,
+      "atg_count": 2670,
+      "orf_simples": 350,
+      "caracteres_invalidos": {},
+      "total_invalidos": 0,
+      "qualidade_zbit": "verde",
+      "qualidade_motivo": "sem inválidos, gaps e ambiguidades dentro do limite",
+      "arquivo_origem": "PV765934.1.fasta"
+    },
+    {
+      "id": "MZ725366.1",
+      "descricao": "Theobroma cacao voucher Indes67-3b chloroplast, complete genome",
+      "comprimento": 160589,
+      "gc_pct": 36.8886,
+      "entropia": 1.949582,
+      "gaps_n_pct": 0.0,
+      "ambiguas_pct": 0.0,
+      "atg_count": 2672,
+      "orf_simples": 371,
+      "caracteres_invalidos": {},
+      "total_invalidos": 0,
+      "qualidade_zbit": "verde",
+      "qualidade_motivo": "sem inválidos, gaps e ambiguidades dentro do limite",
+      "arquivo_origem": "MZ725366.1.fasta"
+    }
+  ],
+  "minimax": {
+    "decisao": "escolher",
+    "escolha": "A_Composicao",
+    "features_escolhidas": [
+      "gc_pct",
+      "entropia"
+    ],
+    "resultados": [
+      {
+        "subconjunto": "A_Composicao",
+        "features": [
+          "gc_pct",
+          "entropia"
+        ],
+        "discriminacao_completa": 0.169516,
+        "discriminacao_pior_caso": 0.037438,
+        "loss": 0.963913
+      },
+      {
+        "subconjunto": "B_Qualidade",
+        "features": [
+          "gaps_n_pct",
+          "entropia"
+        ],
+        "discriminacao_completa": 0.08491,
+        "discriminacao_pior_caso": 0.018134,
+        "loss": 0.982189
+      },
+      {
+        "subconjunto": "C_Completo",
+        "features": [
+          "gc_pct",
+          "entropia",
+          "gaps_n_pct",
+          "orf_simples"
+        ],
+        "discriminacao_completa": 0.129897,
+        "discriminacao_pior_caso": 0.022625,
+        "loss": 0.977875
+      }
+    ],
+    "explicacao": "Minimax escolheu A_Composicao ['gc_pct', 'entropia']: mesmo no pior caso (retirando uma sequência) discrimina 0.037438, acima dos demais; loss 0.963913."
+  },
+  "limites": [
+    "Features de composição (GC, entropia, gaps, ORF simples) descrevem a sequência; não provam função biológica nem descoberta.",
+    "ORF simples é aproximação na fita direta, sem modelo de gene.",
+    "Minimax escolhe o subconjunto de features que melhor distingue ESTAS sequências no pior caso; não valida hipótese biológica."
+  ],
+  "sha256_relatorio": "f49e8178df03ea11428db5f2227ce624ee761108b62cc2e46166a5c98b050866"
+}

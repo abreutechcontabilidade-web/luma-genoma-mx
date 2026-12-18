@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se você usar o Luma Genoma Minimax, cite como abaixo."
+title: "Luma Genoma Minimax"
+abstract: >-
+  Motor de genoma minimax de Ana: zbit fareja a qualidade da sequência
+  (verde/amarelo/vermelho), minimax determinístico decide sob incerteza
+  (pior caso, empate para e declara) qual conjunto de medidas melhor
+  distingue sequências FASTA, com relatório registrado por hash SHA-256.
+  Medido em 18/12/2026 sobre 36 genomas de cloroplasto completos reais de
+  espécies amazônicas/neotropicais do NCBI.
+type: software
+authors:
+  - name: "Ana"
+version: 0.1.0
+license: MIT
+date-released: 2026-12-18
+keywords:
+  - genoma
+  - fasta
+  - minimax
+  - cloroplasto
+  - amazônia
+  - zbit

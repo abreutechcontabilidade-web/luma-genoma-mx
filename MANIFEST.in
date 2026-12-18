@@ -1,0 +1,6 @@
+include README.md CHANGELOG.md CITATION.cff REGISTRO-DE-AUTORIA.md LICENSE
+recursive-include dados *.md *.json
+recursive-include relatorios *.md *.json
+recursive-include scripts *.py
+prune dados/fasta
+global-exclude *.fasta
