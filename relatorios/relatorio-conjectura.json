@@ -1,0 +1,1147 @@
+{
+ "correlacoes_top": [
+  [
+   -0.977,
+   "gc",
+   "gc_janela_sd"
+  ],
+  [
+   0.969,
+   "ir_estimada",
+   "tamanho"
+  ],
+  [
+   0.95,
+   "kmer3_dev",
+   "kmer4_dev"
+  ],
+  [
+   -0.884,
+   "gc_janela_sd",
+   "gc_janela_min"
+  ],
+  [
+   0.868,
+   "gc_janela_sd",
+   "oe_TA"
+  ],
+  [
+   -0.842,
+   "gc_janela_min",
+   "oe_TA"
+  ],
+  [
+   0.841,
+   "gc",
+   "gc_janela_min"
+  ],
+  [
+   -0.839,
+   "oe_AA",
+   "oe_AT"
+  ],
+  [
+   -0.835,
+   "gc",
+   "oe_TA"
+  ],
+  [
+   0.824,
+   "gc_skew",
+   "at_skew"
+  ],
+  [
+   -0.794,
+   "ssr_di_por100k",
+   "gc_janela_sd"
+  ],
+  [
+   0.773,
+   "gc",
+   "ssr_di_por100k"
+  ],
+  [
+   0.706,
+   "homo8_por100k",
+   "gc_janela_sd"
+  ],
+  [
+   -0.688,
+   "gc",
+   "homo8_por100k"
+  ],
+  [
+   -0.631,
+   "homo8_por100k",
+   "ssr_di_por100k"
+  ]
+ ],
+ "data": "2026-12-18",
+ "especies": {
+  "MH348156.1": {
+   "at_skew": -0.012021,
+   "cabecalho": "MH348156.1 Swietenia macrophylla chloroplast, complete genome",
+   "gc": 0.379517,
+   "gc_janela_max": 0.568,
+   "gc_janela_min": 0.252,
+   "gc_janela_sd": 0.062954,
+   "gc_skew": -0.020282,
+   "homo12": 33,
+   "homo8_por100k": 116.778,
+   "ir_estimada": 27042,
+   "kmer3_dev": 0.10859,
+   "kmer4_dev": 0.136909,
+   "maior_corrida": 19,
+   "oe_AA": 1.1589,
+   "oe_AT": 1.0295,
+   "oe_CG": 0.9151,
+   "oe_TA": 0.7856,
+   "ssr_di_por100k": 2637.56,
+   "tamanho": 159276
+  },
+  "MW628962.1": {
+   "at_skew": 0.001549,
+   "cabecalho": "MW628962.1 Bowdichia virgilioides plastid, complete genome",
+   "gc": 0.358871,
+   "gc_janela_max": 0.565,
+   "gc_janela_min": 0.089,
+   "gc_janela_sd": 0.079366,
+   "gc_skew": 0.006459,
+   "homo12": 36,
+   "homo8_por100k": 144.103,
+   "ir_estimada": 26775,
+   "kmer3_dev": 0.103694,
+   "kmer4_dev": 0.135187,
+   "maior_corrida": 17,
+   "oe_AA": 1.1255,
+   "oe_AT": 1.0522,
+   "oe_CG": 0.9253,
+   "oe_TA": 0.8392,
+   "ssr_di_por100k": 2549.087,
+   "tamanho": 163078
+  },
+  "MW628963.1": {
+   "at_skew": -0.008383,
+   "cabecalho": "MW628963.1 Myroxylon balsamum plastid, complete genome",
+   "gc": 0.345569,
+   "gc_janela_max": 0.576,
+   "gc_janela_min": 0.078,
+   "gc_janela_sd": 0.085913,
+   "gc_skew": -0.012907,
+   "homo12": 54,
+   "homo8_por100k": 150.534,
+   "ir_estimada": 41114,
+   "kmer3_dev": 0.099848,
+   "kmer4_dev": 0.130238,
+   "maior_corrida": 21,
+   "oe_AA": 1.1216,
+   "oe_AT": 1.0594,
+   "oe_CG": 0.9464,
+   "oe_TA": 0.8531,
+   "ssr_di_por100k": 2555.168,
+   "tamanho": 179362
+  },
+  "NC_010323.1": {
+   "at_skew": -0.011639,
+   "cabecalho": "NC_010323.1 Carica papaya chloroplast, complete genome",
+   "gc": 0.368907,
+   "gc_janela_max": 0.568,
+   "gc_janela_min": 0.229,
+   "gc_janela_sd": 0.069164,
+   "gc_skew": -0.017778,
+   "homo12": 14,
+   "homo8_por100k": 118.051,
+   "ir_estimada": 26316,
+   "kmer3_dev": 0.102459,
+   "kmer4_dev": 0.130791,
+   "maior_corrida": 15,
+   "oe_AA": 1.1426,
+   "oe_AT": 1.0333,
+   "oe_CG": 0.8874,
+   "oe_TA": 0.8042,
+   "ssr_di_por100k": 2595.253,
+   "tamanho": 160100
+  },
+  "NC_014676.2": {
+   "at_skew": -0.016333,
+   "cabecalho": "NC_014676.2 Theobroma cacao chloroplast, complete genome",
+   "gc": 0.368742,
+   "gc_janela_max": 0.571,
+   "gc_janela_min": 0.195,
+   "gc_janela_sd": 0.068484,
+   "gc_skew": -0.020042,
+   "homo12": 11,
+   "homo8_por100k": 135.725,
+   "ir_estimada": 25583,
+   "kmer3_dev": 0.10285,
+   "kmer4_dev": 0.131643,
+   "maior_corrida": 14,
+   "oe_AA": 1.1491,
+   "oe_AT": 1.0397,
+   "oe_CG": 0.9114,
+   "oe_TA": 0.815,
+   "ssr_di_por100k": 2584.377,
+   "tamanho": 160619
+  },
+  "NC_015308.1": {
+   "at_skew": -0.005638,
+   "cabecalho": "NC_015308.1 Hevea brasiliensis chloroplast, complete genome",
+   "gc": 0.357439,
+   "gc_janela_max": 0.561,
+   "gc_janela_min": 0.149,
+   "gc_janela_sd": 0.077757,
+   "gc_skew": 0.003645,
+   "homo12": 38,
+   "homo8_por100k": 142.067,
+   "ir_estimada": 26989,
+   "kmer3_dev": 0.101312,
+   "kmer4_dev": 0.128101,
+   "maior_corrida": 19,
+   "oe_AA": 1.1425,
+   "oe_AT": 1.0252,
+   "oe_CG": 0.9104,
+   "oe_TA": 0.8206,
+   "ssr_di_por100k": 2548.529,
+   "tamanho": 161191
+  },
+  "NC_026220.1": {
+   "at_skew": -0.009032,
+   "cabecalho": "NC_026220.1 Ananas comosus chloroplast DNA, complete genome",
+   "gc": 0.373731,
+   "gc_janela_max": 0.568,
+   "gc_janela_min": 0.247,
+   "gc_janela_sd": 0.065173,
+   "gc_skew": -0.018756,
+   "homo12": 22,
+   "homo8_por100k": 80.809,
+   "ir_estimada": 26768,
+   "kmer3_dev": 0.09826,
+   "kmer4_dev": 0.126848,
+   "maior_corrida": 17,
+   "oe_AA": 1.1149,
+   "oe_AT": 1.0527,
+   "oe_CG": 0.867,
+   "oe_TA": 0.8142,
+   "ssr_di_por100k": 2686.111,
+   "tamanho": 159636
+  },
+  "NC_029947.1": {
+   "at_skew": -0.009214,
+   "cabecalho": "NC_029947.1 Mauritia flexuosa chloroplast, complete genome",
+   "gc": 0.374478,
+   "gc_janela_max": 0.572,
+   "gc_janela_min": 0.237,
+   "gc_janela_sd": 0.064663,
+   "gc_skew": -0.017351,
+   "homo12": 19,
+   "homo8_por100k": 105.521,
+   "ir_estimada": 26716,
+   "kmer3_dev": 0.09889,
+   "kmer4_dev": 0.127647,
+   "maior_corrida": 16,
+   "oe_AA": 1.1186,
+   "oe_AT": 1.0554,
+   "oe_CG": 0.8775,
+   "oe_TA": 0.8087,
+   "ssr_di_por100k": 2719.244,
+   "tamanho": 156367
+  },
+  "NC_031189.1": {
+   "at_skew": -0.013053,
+   "cabecalho": "NC_031189.1 Persea americana voucher SY1359 chloroplast, complete genome",
+   "gc": 0.391041,
+   "gc_janela_max": 0.564,
+   "gc_janela_min": 0.295,
+   "gc_janela_sd": 0.056907,
+   "gc_skew": -0.019172,
+   "homo12": 27,
+   "homo8_por100k": 91.014,
+   "ir_estimada": 20004,
+   "kmer3_dev": 0.10386,
+   "kmer4_dev": 0.133156,
+   "maior_corrida": 16,
+   "oe_AA": 1.1151,
+   "oe_AT": 1.0667,
+   "oe_CG": 0.8588,
+   "oe_TA": 0.7937,
+   "ssr_di_por100k": 2722.576,
+   "tamanho": 152723
+  },
+  "NC_034992.1": {
+   "at_skew": -0.008915,
+   "cabecalho": "NC_034992.1 Samanea saman chloroplast, complete genome",
+   "gc": 0.352592,
+   "gc_janela_max": 0.562,
+   "gc_janela_min": 0.133,
+   "gc_janela_sd": 0.077435,
+   "gc_skew": -0.012887,
+   "homo12": 38,
+   "homo8_por100k": 139.771,
+   "ir_estimada": 39988,
+   "kmer3_dev": 0.103996,
+   "kmer4_dev": 0.133578,
+   "maior_corrida": 33,
+   "oe_AA": 1.1347,
+   "oe_AT": 1.0384,
+   "oe_CG": 0.9039,
+   "oe_TA": 0.8211,
+   "ssr_di_por100k": 2545.313,
+   "tamanho": 176717
+  },
+  "NC_035239.1": {
+   "at_skew": -0.011613,
+   "cabecalho": "NC_035239.1 Mangifera indica chloroplast, complete genome",
+   "gc": 0.37892,
+   "gc_janela_max": 0.571,
+   "gc_janela_min": 0.259,
+   "gc_janela_sd": 0.063234,
+   "gc_skew": -0.016927,
+   "homo12": 16,
+   "homo8_por100k": 103.308,
+   "ir_estimada": 26403,
+   "kmer3_dev": 0.106477,
+   "kmer4_dev": 0.134666,
+   "maior_corrida": 16,
+   "oe_AA": 1.1489,
+   "oe_AT": 1.0263,
+   "oe_CG": 0.9213,
+   "oe_TA": 0.7917,
+   "ssr_di_por100k": 2628.343,
+   "tamanho": 157780
+  },
+  "NC_036412.1": {
+   "at_skew": -0.010567,
+   "cabecalho": "NC_036412.1 Bertholletia excelsa voucher NY:Mori25637 chloroplast, complete genome",
+   "gc": 0.364263,
+   "gc_janela_max": 0.572,
+   "gc_janela_min": 0.199,
+   "gc_janela_sd": 0.070618,
+   "gc_skew": -0.0181,
+   "homo12": 9,
+   "homo8_por100k": 95.967,
+   "ir_estimada": 27954,
+   "kmer3_dev": 0.10462,
+   "kmer4_dev": 0.133007,
+   "maior_corrida": 17,
+   "oe_AA": 1.1381,
+   "oe_AT": 1.0292,
+   "oe_CG": 0.8556,
+   "oe_TA": 0.7996,
+   "ssr_di_por100k": 2598.584,
+   "tamanho": 160472
+  },
+  "NC_037251.1": {
+   "at_skew": -0.010975,
+   "cabecalho": "NC_037251.1 Cedrela odorata chloroplast, complete genome",
+   "gc": 0.378795,
+   "gc_janela_max": 0.568,
+   "gc_janela_min": 0.255,
+   "gc_janela_sd": 0.062626,
+   "gc_skew": -0.019364,
+   "homo12": 11,
+   "homo8_por100k": 121.091,
+   "ir_estimada": 26902,
+   "kmer3_dev": 0.107192,
+   "kmer4_dev": 0.135117,
+   "maior_corrida": 18,
+   "oe_AA": 1.1575,
+   "oe_AT": 1.0291,
+   "oe_CG": 0.9148,
+   "oe_TA": 0.7885,
+   "ssr_di_por100k": 2634.367,
+   "tamanho": 158558
+  },
+  "NC_037442.1": {
+   "at_skew": -0.011088,
+   "cabecalho": "NC_037442.1 Carapa guianensis chloroplast, complete genome",
+   "gc": 0.379056,
+   "gc_janela_max": 0.573,
+   "gc_janela_min": 0.251,
+   "gc_janela_sd": 0.06292,
+   "gc_skew": -0.019999,
+   "homo12": 25,
+   "homo8_por100k": 118.508,
+   "ir_estimada": 27066,
+   "kmer3_dev": 0.108436,
+   "kmer4_dev": 0.136463,
+   "maior_corrida": 19,
+   "oe_AA": 1.1588,
+   "oe_AT": 1.0273,
+   "oe_CG": 0.9152,
+   "oe_TA": 0.7873,
+   "ssr_di_por100k": 2630.374,
+   "tamanho": 159483
+  },
+  "NC_039763.1": {
+   "at_skew": -0.014603,
+   "cabecalho": "NC_039763.1 Cecropia pachystachya chloroplast, complete genome",
+   "gc": 0.365386,
+   "gc_janela_max": 0.559,
+   "gc_janela_min": 0.215,
+   "gc_janela_sd": 0.072113,
+   "gc_skew": -0.010917,
+   "homo12": 35,
+   "homo8_por100k": 104.596,
+   "ir_estimada": 25451,
+   "kmer3_dev": 0.095202,
+   "kmer4_dev": 0.122112,
+   "maior_corrida": 33,
+   "oe_AA": 1.1474,
+   "oe_AT": 1.0251,
+   "oe_CG": 0.914,
+   "oe_TA": 0.833,
+   "ssr_di_por100k": 2598.019,
+   "tamanho": 153925
+  },
+  "NC_041550.1": {
+   "at_skew": -0.012152,
+   "cabecalho": "NC_041550.1 Bixa orellana chloroplast, complete genome",
+   "gc": 0.364152,
+   "gc_janela_max": 0.563,
+   "gc_janela_min": 0.235,
+   "gc_janela_sd": 0.071869,
+   "gc_skew": -0.006878,
+   "homo12": 8,
+   "homo8_por100k": 152.153,
+   "ir_estimada": 25348,
+   "kmer3_dev": 0.100784,
+   "kmer4_dev": 0.130407,
+   "maior_corrida": 13,
+   "oe_AA": 1.1527,
+   "oe_AT": 1.0308,
+   "oe_CG": 0.9034,
+   "oe_TA": 0.8143,
+   "ssr_di_por100k": 2557.167,
+   "tamanho": 159708
+  },
+  "NC_044482.1": {
+   "at_skew": -0.012883,
+   "cabecalho": "NC_044482.1 Astrocaryum aculeatum chloroplast, complete genome",
+   "gc": 0.374302,
+   "gc_janela_max": 0.571,
+   "gc_janela_min": 0.208,
+   "gc_janela_sd": 0.065566,
+   "gc_skew": -0.017345,
+   "homo12": 7,
+   "homo8_por100k": 107.14,
+   "ir_estimada": 27080,
+   "kmer3_dev": 0.09833,
+   "kmer4_dev": 0.127157,
+   "maior_corrida": 18,
+   "oe_AA": 1.1131,
+   "oe_AT": 1.0566,
+   "oe_CG": 0.8824,
+   "oe_TA": 0.811,
+   "ssr_di_por100k": 2699.548,
+   "tamanho": 156804
+  },
+  "NC_044627.1": {
+   "at_skew": -0.014275,
+   "cabecalho": "NC_044627.1 Stryphnodendron adstringens chloroplast, complete genome",
+   "gc": 0.359403,
+   "gc_janela_max": 0.565,
+   "gc_janela_min": 0.176,
+   "gc_janela_sd": 0.076746,
+   "gc_skew": -0.02052,
+   "homo12": 42,
+   "homo8_por100k": 131.344,
+   "ir_estimada": 26168,
+   "kmer3_dev": 0.10325,
+   "kmer4_dev": 0.133477,
+   "maior_corrida": 23,
+   "oe_AA": 1.1392,
+   "oe_AT": 1.0377,
+   "oe_CG": 0.913,
+   "oe_TA": 0.8195,
+   "ssr_di_por100k": 2570.158,
+   "tamanho": 162169
+  },
+  "NC_047315.1": {
+   "at_skew": -0.009512,
+   "cabecalho": "NC_047315.1 Inga edulis voucher Yi14577-KUN plastid, complete genome",
+   "gc": 0.35485,
+   "gc_janela_max": 0.565,
+   "gc_janela_min": 0.183,
+   "gc_janela_sd": 0.075898,
+   "gc_skew": -0.012865,
+   "homo12": 48,
+   "homo8_por100k": 136.047,
+   "ir_estimada": 40443,
+   "kmer3_dev": 0.105328,
+   "kmer4_dev": 0.135334,
+   "maior_corrida": 18,
+   "oe_AA": 1.138,
+   "oe_AT": 1.0366,
+   "oe_CG": 0.8871,
+   "oe_TA": 0.8168,
+   "ssr_di_por100k": 2536.517,
+   "tamanho": 175674
+  },
+  "NC_052008.1": {
+   "at_skew": 0.003345,
+   "cabecalho": "NC_052008.1 Annona muricata chloroplast, complete genome",
+   "gc": 0.399157,
+   "gc_janela_max": 0.573,
+   "gc_janela_min": 0.269,
+   "gc_janela_sd": 0.052883,
+   "gc_skew": 0.014006,
+   "homo12": 18,
+   "homo8_por100k": 58.662,
+   "ir_estimada": 59820,
+   "kmer3_dev": 0.107659,
+   "kmer4_dev": 0.137045,
+   "maior_corrida": 19,
+   "oe_AA": 1.1396,
+   "oe_AT": 1.0415,
+   "oe_CG": 0.9635,
+   "oe_TA": 0.7856,
+   "ssr_di_por100k": 2686.724,
+   "tamanho": 196038
+  },
+  "NC_052730.1": {
+   "at_skew": -0.011097,
+   "cabecalho": "NC_052730.1 Pouteria caimito chloroplast, complete genome",
+   "gc": 0.368283,
+   "gc_janela_max": 0.571,
+   "gc_janela_min": 0.2,
+   "gc_janela_sd": 0.069942,
+   "gc_skew": -0.02023,
+   "homo12": 42,
+   "homo8_por100k": 104.458,
+   "ir_estimada": 26104,
+   "kmer3_dev": 0.104129,
+   "kmer4_dev": 0.133144,
+   "maior_corrida": 22,
+   "oe_AA": 1.1386,
+   "oe_AT": 1.0332,
+   "oe_CG": 0.8694,
+   "oe_TA": 0.8055,
+   "ssr_di_por100k": 2610.184,
+   "tamanho": 158916
+  },
+  "NC_053850.1": {
+   "at_skew": -0.012601,
+   "cabecalho": "NC_053850.1 Chrysophyllum cainito chloroplast, complete genome",
+   "gc": 0.367991,
+   "gc_janela_max": 0.573,
+   "gc_janela_min": 0.197,
+   "gc_janela_sd": 0.0703,
+   "gc_skew": -0.020427,
+   "homo12": 46,
+   "homo8_por100k": 105.766,
+   "ir_estimada": 26061,
+   "kmer3_dev": 0.104176,
+   "kmer4_dev": 0.133079,
+   "maior_corrida": 21,
+   "oe_AA": 1.138,
+   "oe_AT": 1.033,
+   "oe_CG": 0.8699,
+   "oe_TA": 0.8051,
+   "ssr_di_por100k": 2603.862,
+   "tamanho": 158841
+  },
+  "NC_057603.1": {
+   "at_skew": -0.010121,
+   "cabecalho": "NC_057603.1 Euterpe oleracea chloroplast, complete genome",
+   "gc": 0.37344,
+   "gc_janela_max": 0.568,
+   "gc_janela_min": 0.24,
+   "gc_janela_sd": 0.065594,
+   "gc_skew": -0.017419,
+   "homo12": 21,
+   "homo8_por100k": 113.349,
+   "ir_estimada": 27132,
+   "kmer3_dev": 0.097856,
+   "kmer4_dev": 0.127235,
+   "maior_corrida": 16,
+   "oe_AA": 1.113,
+   "oe_AT": 1.0567,
+   "oe_CG": 0.8839,
+   "oe_TA": 0.8121,
+   "ssr_di_por100k": 2702.107,
+   "tamanho": 158802
+  },
+  "NC_058537.1": {
+   "at_skew": -0.000101,
+   "cabecalho": "NC_058537.1 Dalbergia nigra chloroplast, complete genome",
+   "gc": 0.360471,
+   "gc_janela_max": 0.575,
+   "gc_janela_min": 0.2,
+   "gc_janela_sd": 0.075511,
+   "gc_skew": 0.006858,
+   "homo12": 47,
+   "homo8_por100k": 195.069,
+   "ir_estimada": 25747,
+   "kmer3_dev": 0.103998,
+   "kmer4_dev": 0.134412,
+   "maior_corrida": 17,
+   "oe_AA": 1.1414,
+   "oe_AT": 1.0314,
+   "oe_CG": 0.9244,
+   "oe_TA": 0.82,
+   "ssr_di_por100k": 2550.699,
+   "tamanho": 155330
+  },
+  "NC_058755.1": {
+   "at_skew": -0.009792,
+   "cabecalho": "NC_058755.1 Astronium urundeuva chloroplast, complete genome",
+   "gc": 0.378527,
+   "gc_janela_max": 0.571,
+   "gc_janela_min": 0.266,
+   "gc_janela_sd": 0.062988,
+   "gc_skew": -0.01887,
+   "homo12": 12,
+   "homo8_por100k": 107.579,
+   "ir_estimada": 26526,
+   "kmer3_dev": 0.106559,
+   "kmer4_dev": 0.1348,
+   "maior_corrida": 14,
+   "oe_AA": 1.156,
+   "oe_AT": 1.026,
+   "oe_CG": 0.9137,
+   "oe_TA": 0.7902,
+   "ssr_di_por100k": 2619.415,
+   "tamanho": 159883
+  },
+  "NC_061546.1": {
+   "at_skew": -0.013701,
+   "cabecalho": "NC_061546.1 Ocotea odorifera voucher HRCB:56142 chloroplast, complete genome",
+   "gc": 0.391782,
+   "gc_janela_max": 0.572,
+   "gc_janela_min": 0.296,
+   "gc_janela_sd": 0.056444,
+   "gc_skew": -0.005886,
+   "homo12": 22,
+   "homo8_por100k": 86.475,
+   "ir_estimada": 20059,
+   "kmer3_dev": 0.104584,
+   "kmer4_dev": 0.133847,
+   "maior_corrida": 20,
+   "oe_AA": 1.1186,
+   "oe_AT": 1.0661,
+   "oe_CG": 0.8635,
+   "oe_TA": 0.7911,
+   "ssr_di_por100k": 2716.743,
+   "tamanho": 152646
+  },
+  "NC_065468.1": {
+   "at_skew": -0.005632,
+   "cabecalho": "NC_065468.1 Musa acuminata cv. Grand Nain chloroplast complete genome",
+   "gc": 0.368194,
+   "gc_janela_max": 0.573,
+   "gc_janela_min": 0.182,
+   "gc_janela_sd": 0.065971,
+   "gc_skew": -0.013508,
+   "homo12": 9,
+   "homo8_por100k": 88.668,
+   "ir_estimada": 35981,
+   "kmer3_dev": 0.094901,
+   "kmer4_dev": 0.122208,
+   "maior_corrida": 18,
+   "oe_AA": 1.1149,
+   "oe_AT": 1.0422,
+   "oe_CG": 0.8859,
+   "oe_TA": 0.8222,
+   "ssr_di_por100k": 2677.643,
+   "tamanho": 170299
+  },
+  "NC_066083.1": {
+   "at_skew": -0.014948,
+   "cabecalho": "NC_066083.1 Hymenaea courbaril chloroplast, complete genome",
+   "gc": 0.357959,
+   "gc_janela_max": 0.576,
+   "gc_janela_min": 0.165,
+   "gc_janela_sd": 0.076532,
+   "gc_skew": -0.015769,
+   "homo12": 30,
+   "homo8_por100k": 113.646,
+   "ir_estimada": 26067,
+   "kmer3_dev": 0.100372,
+   "kmer4_dev": 0.130919,
+   "maior_corrida": 18,
+   "oe_AA": 1.1349,
+   "oe_AT": 1.0465,
+   "oe_CG": 0.9392,
+   "oe_TA": 0.8331,
+   "ssr_di_por100k": 2567.641,
+   "tamanho": 160147
+  },
+  "NC_067514.1": {
+   "at_skew": -0.015176,
+   "cabecalho": "NC_067514.1 Amburana cearensis voucher RB:N.L.Nunes 19 plastid, complete genome",
+   "gc": 0.354508,
+   "gc_janela_max": 0.564,
+   "gc_janela_min": 0.175,
+   "gc_janela_sd": 0.080305,
+   "gc_skew": -0.019713,
+   "homo12": 43,
+   "homo8_por100k": 158.318,
+   "ir_estimada": 25219,
+   "kmer3_dev": 0.102034,
+   "kmer4_dev": 0.133632,
+   "maior_corrida": 20,
+   "oe_AA": 1.1353,
+   "oe_AT": 1.0472,
+   "oe_CG": 0.9261,
+   "oe_TA": 0.8349,
+   "ssr_di_por100k": 2555.349,
+   "tamanho": 161700
+  },
+  "NC_084136.1": {
+   "at_skew": -0.015437,
+   "cabecalho": "NC_084136.1 Ochroma pyramidale chloroplast, complete genome",
+   "gc": 0.367765,
+   "gc_janela_max": 0.576,
+   "gc_janela_min": 0.226,
+   "gc_janela_sd": 0.069338,
+   "gc_skew": -0.019984,
+   "homo12": 35,
+   "homo8_por100k": 138.187,
+   "ir_estimada": 25670,
+   "kmer3_dev": 0.103395,
+   "kmer4_dev": 0.13267,
+   "maior_corrida": 24,
+   "oe_AA": 1.1513,
+   "oe_AT": 1.0373,
+   "oe_CG": 0.9206,
+   "oe_TA": 0.8135,
+   "ssr_di_por100k": 2575.368,
+   "tamanho": 161375
+  },
+  "PQ868097.1": {
+   "at_skew": -0.010004,
+   "cabecalho": "PQ868097.1 Cedrelinga cateniformis voucher Herbario-Herrerense MERP930 plastid, complete genome",
+   "gc": 0.353209,
+   "gc_janela_max": 0.561,
+   "gc_janela_min": 0.2,
+   "gc_janela_sd": 0.077055,
+   "gc_skew": -0.013171,
+   "homo12": 25,
+   "homo8_por100k": 140.917,
+   "ir_estimada": 39668,
+   "kmer3_dev": 0.104695,
+   "kmer4_dev": 0.135358,
+   "maior_corrida": 17,
+   "oe_AA": 1.133,
+   "oe_AT": 1.0412,
+   "oe_CG": 0.896,
+   "oe_TA": 0.8192,
+   "ssr_di_por100k": 2558.008,
+   "tamanho": 176700
+  },
+  "PV021911.1": {
+   "at_skew": -0.011332,
+   "cabecalho": "PV021911.1 Coffea arabica chloroplast, complete genome",
+   "gc": 0.374247,
+   "gc_janela_max": 0.572,
+   "gc_janela_min": 0.245,
+   "gc_janela_sd": 0.065925,
+   "gc_skew": -0.018544,
+   "homo12": 7,
+   "homo8_por100k": 74.103,
+   "ir_estimada": 25980,
+   "kmer3_dev": 0.105233,
+   "kmer4_dev": 0.133048,
+   "maior_corrida": 13,
+   "oe_AA": 1.1567,
+   "oe_AT": 1.02,
+   "oe_CG": 0.8838,
+   "oe_TA": 0.804,
+   "ssr_di_por100k": 2527.241,
+   "tamanho": 155189
+  },
+  "PV870824.1": {
+   "at_skew": -0.00374,
+   "cabecalho": "PV870824.1 Centrolobium robustum voucher Yi15250-KUN chloroplast, complete genome",
+   "gc": 0.361997,
+   "gc_janela_max": 0.565,
+   "gc_janela_min": 0.216,
+   "gc_janela_sd": 0.073718,
+   "gc_skew": 0.016887,
+   "homo12": 45,
+   "homo8_por100k": 180.051,
+   "ir_estimada": 25965,
+   "kmer3_dev": 0.103987,
+   "kmer4_dev": 0.134543,
+   "maior_corrida": 18,
+   "oe_AA": 1.1412,
+   "oe_AT": 1.0382,
+   "oe_CG": 0.9307,
+   "oe_TA": 0.8211,
+   "ssr_di_por100k": 2574.853,
+   "tamanho": 158844
+  },
+  "PX309532.1": {
+   "at_skew": 0.01248,
+   "cabecalho": "PX309532.1 Manihot esculenta chloroplast, complete genome",
+   "gc": 0.358713,
+   "gc_janela_max": 0.572,
+   "gc_janela_min": 0.119,
+   "gc_janela_sd": 0.07864,
+   "gc_skew": 0.016565,
+   "homo12": 24,
+   "homo8_por100k": 138.647,
+   "ir_estimada": 27215,
+   "kmer3_dev": 0.099829,
+   "kmer4_dev": 0.127679,
+   "maior_corrida": 18,
+   "oe_AA": 1.1307,
+   "oe_AT": 1.0336,
+   "oe_CG": 0.9211,
+   "oe_TA": 0.8314,
+   "ssr_di_por100k": 2538.979,
+   "tamanho": 161561
+  },
+  "QB095431.1": {
+   "at_skew": -0.013914,
+   "cabecalho": "QB095431.1 Parkia pendula chloroplast, complete genome",
+   "gc": 0.359883,
+   "gc_janela_max": 0.572,
+   "gc_janela_min": 0.123,
+   "gc_janela_sd": 0.077212,
+   "gc_skew": -0.009706,
+   "homo12": 32,
+   "homo8_por100k": 120.774,
+   "ir_estimada": 26077,
+   "kmer3_dev": 0.101085,
+   "kmer4_dev": 0.130188,
+   "maior_corrida": 18,
+   "oe_AA": 1.1331,
+   "oe_AT": 1.0427,
+   "oe_CG": 0.9093,
+   "oe_TA": 0.8294,
+   "ssr_di_por100k": 2586.431,
+   "tamanho": 161458
+  },
+  "QB228299.1": {
+   "at_skew": -0.01603,
+   "cabecalho": "QB228299.1 Theobroma grandiflorum isolate SWP143 chloroplast, complete genome",
+   "gc": 0.368308,
+   "gc_janela_max": 0.569,
+   "gc_janela_min": 0.202,
+   "gc_janela_sd": 0.069704,
+   "gc_skew": -0.020051,
+   "homo12": 9,
+   "homo8_por100k": 133.026,
+   "ir_estimada": 25215,
+   "kmer3_dev": 0.102568,
+   "kmer4_dev": 0.131524,
+   "maior_corrida": 14,
+   "oe_AA": 1.1479,
+   "oe_AT": 1.0416,
+   "oe_CG": 0.913,
+   "oe_TA": 0.8167,
+   "ssr_di_por100k": 2583.436,
+   "tamanho": 160871
+  }
+ },
+ "n_especies": 36,
+ "outliers": {
+  "at_skew": {
+   "mediana": -0.0110925,
+   "top": [
+    [
+     "PX309532.1",
+     7.5
+    ],
+    [
+     "NC_052008.1",
+     4.6
+    ],
+    [
+     "MW628962.1",
+     4.02
+    ]
+   ]
+  },
+  "gc": {
+   "mediana": 0.36809250000000004,
+   "top": [
+    [
+     "NC_052008.1",
+     2.48
+    ],
+    [
+     "NC_061546.1",
+     1.89
+    ],
+    [
+     "NC_031189.1",
+     1.83
+    ]
+   ]
+  },
+  "gc_janela_max": {
+   "mediana": 0.571,
+   "top": [
+    [
+     "NC_039763.1",
+     -2.7
+    ],
+    [
+     "NC_015308.1",
+     -2.25
+    ],
+    [
+     "PQ868097.1",
+     -2.25
+    ]
+   ]
+  },
+  "gc_janela_min": {
+   "mediana": 0.20500000000000002,
+   "top": [
+    [
+     "MW628963.1",
+     -2.56
+    ],
+    [
+     "MW628962.1",
+     -2.34
+    ],
+    [
+     "NC_061546.1",
+     1.83
+    ]
+   ]
+  },
+  "gc_janela_sd": {
+   "mediana": 0.069823,
+   "top": [
+    [
+     "NC_052008.1",
+     -1.8
+    ],
+    [
+     "MW628963.1",
+     1.71
+    ],
+    [
+     "NC_061546.1",
+     -1.43
+    ]
+   ]
+  },
+  "gc_skew": {
+   "mediana": -0.017348,
+   "top": [
+    [
+     "PV870824.1",
+     7.94
+    ],
+    [
+     "PX309532.1",
+     7.87
+    ],
+    [
+     "NC_052008.1",
+     7.27
+    ]
+   ]
+  },
+  "homo12": {
+   "mediana": 25.0,
+   "top": [
+    [
+     "MW628963.1",
+     1.5
+    ],
+    [
+     "NC_047315.1",
+     1.19
+    ],
+    [
+     "NC_058537.1",
+     1.14
+    ]
+   ]
+  },
+  "homo8_por100k": {
+   "mediana": 118.2795,
+   "top": [
+    [
+     "NC_058537.1",
+     2.75
+    ],
+    [
+     "PV870824.1",
+     2.21
+    ],
+    [
+     "NC_052008.1",
+     -2.13
+    ]
+   ]
+  },
+  "ir_estimada": {
+   "mediana": 26464.5,
+   "top": [
+    [
+     "NC_052008.1",
+     35.07
+    ],
+    [
+     "MW628963.1",
+     15.4
+    ],
+    [
+     "NC_047315.1",
+     14.7
+    ]
+   ]
+  },
+  "kmer3_dev": {
+   "mediana": 0.1035445,
+   "top": [
+    [
+     "NC_065468.1",
+     -2.9
+    ],
+    [
+     "NC_039763.1",
+     -2.8
+    ],
+    [
+     "NC_057603.1",
+     -1.91
+    ]
+   ]
+  },
+  "kmer4_dev": {
+   "mediana": 0.1330635,
+   "top": [
+    [
+     "NC_039763.1",
+     -3.46
+    ],
+    [
+     "NC_065468.1",
+     -3.43
+    ],
+    [
+     "NC_026220.1",
+     -1.96
+    ]
+   ]
+  },
+  "maior_corrida": {
+   "mediana": 18.0,
+   "top": [
+    [
+     "NC_034992.1",
+     5.06
+    ],
+    [
+     "NC_039763.1",
+     5.06
+    ],
+    [
+     "NC_084136.1",
+     2.02
+    ]
+   ]
+  },
+  "oe_AA": {
+   "mediana": 1.13835,
+   "top": [
+    [
+     "NC_057603.1",
+     -1.7
+    ],
+    [
+     "NC_044482.1",
+     -1.69
+    ],
+    [
+     "NC_026220.1",
+     -1.57
+    ]
+   ]
+  },
+  "oe_AT": {
+   "mediana": 1.03795,
+   "top": [
+    [
+     "NC_031189.1",
+     2.28
+    ],
+    [
+     "NC_061546.1",
+     2.23
+    ],
+    [
+     "MW628963.1",
+     1.7
+    ]
+   ]
+  },
+  "oe_CG": {
+   "mediana": 0.9109,
+   "top": [
+    [
+     "NC_036412.1",
+     -2.48
+    ],
+    [
+     "NC_052008.1",
+     2.36
+    ],
+    [
+     "NC_031189.1",
+     -2.33
+    ]
+   ]
+  },
+  "oe_TA": {
+   "mediana": 0.81425,
+   "top": [
+    [
+     "MW628963.1",
+     2.73
+    ],
+    [
+     "MH348156.1",
+     -2.01
+    ],
+    [
+     "NC_052008.1",
+     -2.01
+    ]
+   ]
+  },
+  "ssr_di_por100k": {
+   "mediana": 2590.842,
+   "top": [
+    [
+     "NC_031189.1",
+     2.31
+    ],
+    [
+     "NC_029947.1",
+     2.25
+    ],
+    [
+     "NC_061546.1",
+     2.2
+    ]
+   ]
+  },
+  "tamanho": {
+   "mediana": 159991.5,
+   "top": [
+    [
+     "NC_052008.1",
+     16.02
+    ],
+    [
+     "MW628963.1",
+     8.61
+    ],
+    [
+     "NC_034992.1",
+     7.43
+    ]
+   ]
+  }
+ }
+}

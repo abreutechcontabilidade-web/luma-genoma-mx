@@ -6,10 +6,9 @@ conjunto de medidas melhor distingue as sequências. Cada análise sai com
 relatório registrado por hash SHA-256.
 
 > Estado: **versão 0.1.0 publicada em 18/12/2026** no repositório
-> público `abreutechcontabilidade-web/luma-genoma-mx`, com licença MIT
-> aprovada pela autora. Publicação no PyPI preparada via Trusted
-> Publishing (OIDC do GitHub Actions, sem token), aguardando o cadastro
-> do publicador pendente no PyPI pela autora.
+> público `abreutechcontabilidade-web/luma-genoma-mx` e no PyPI
+> (`pip install luma-genoma-minimax`, via Trusted Publishing, sem
+> token), com licença MIT aprovada pela autora.
 > Nome final escolhido pela autora: Luma Genoma Minimax
 > (pacote `luma-genoma-minimax`, conferido livre no PyPI em 18/12/2026).
 
@@ -99,6 +98,19 @@ Testes (13 do motor + 2 do pacote, sem rede):
 ```bash
 python -m unittest discover -s testes
 ```
+
+## Conjectura registrada (18/12/2026)
+
+Previsão **pré-registrada, não descoberta**: tamboril
+(*Enterolobium contortisiliquum*) e *Albizia niopoides*, ainda sem
+plastoma completo no NCBI, terão, quando sequenciadas, região repetida
+invertida (IR) expandida de **38–42 kb por cópia**, plastoma total de
+**173–179 kb** e SSC menor que **7 kb**. Enunciado, evidência medida,
+literatura conferida, o que derrubaria a conjectura e teste proposto em
+[`CONJECTURA.md`](CONJECTURA.md); dados em
+`relatorios/relatorio-conjectura.json` (SHA-256
+`1d8c3ce3f420966026b3cf74858d748a680efcc61ad927fa21028e725c97de1f`),
+código em `scripts/conjectura.py`.
 
 ## Limites declarados
 

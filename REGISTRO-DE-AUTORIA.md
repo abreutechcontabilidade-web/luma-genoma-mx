@@ -85,3 +85,17 @@ Decisões dela, nesta ordem:
   GitHub Actions, workflow `.github/workflows/publish-pypi.yml`, sem
   token e sem credencial), aguardando o cadastro do publicador pendente
   no PyPI pela autora; depois do cadastro, o disparo é manual.
+
+## Conjectura própria registrada (18/12/2026)
+
+Em 18/12/2026, após a publicação no GitHub e no PyPI, Ana autorizou
+publicar neste repositório a conjectura própria do motor: tamboril
+(*Enterolobium contortisiliquum*) e *Albizia niopoides*, ainda sem
+plastoma completo no NCBI, terão IR expandida de 38–42 kb por cópia,
+plastoma total de 173–179 kb e SSC menor que 7 kb quando sequenciadas.
+É previsão pré-registrada com data e hash, **não descoberta**: o teste
+(campo pelo CPF Arbóreo + laboratório parceiro) ainda não aconteceu.
+Enunciado completo em `CONJECTURA.md`; dados em
+`relatorios/relatorio-conjectura.json`, SHA-256
+`1d8c3ce3f420966026b3cf74858d748a680efcc61ad927fa21028e725c97de1f`
+(idêntico em duas rodadas); código em `scripts/conjectura.py`.
