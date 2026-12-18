@@ -7,7 +7,9 @@ relatório registrado por hash SHA-256.
 
 > Estado: **versão 0.1.0 publicada em 18/12/2026** no repositório
 > público `abreutechcontabilidade-web/luma-genoma-mx`, com licença MIT
-> aprovada pela autora. Publicação no PyPI é o passo seguinte.
+> aprovada pela autora. Publicação no PyPI preparada via Trusted
+> Publishing (OIDC do GitHub Actions, sem token), aguardando o cadastro
+> do publicador pendente no PyPI pela autora.
 > Nome final escolhido pela autora: Luma Genoma Minimax
 > (pacote `luma-genoma-minimax`, conferido livre no PyPI em 18/12/2026).
 

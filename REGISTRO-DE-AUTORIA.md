@@ -81,5 +81,7 @@ Decisões dela, nesta ordem:
   ("Aprovo MIT, pode publicar").
 - ✅ Nome público de autoria: "Ana" (nenhum sobrenome presumido).
 - ✅ Publicado no GitHub em 18/12/2026, com aprovação explícita dela.
-- ⏳ PyPI: passo seguinte, com chave limitada ao projeto guardada no
-  cofre; credencial nenhuma por chat, como combinado para o luma-audit.
+- ⏳ PyPI: publicação preparada via Trusted Publishing (OIDC do
+  GitHub Actions, workflow `.github/workflows/publish-pypi.yml`, sem
+  token e sem credencial), aguardando o cadastro do publicador pendente
+  no PyPI pela autora; depois do cadastro, o disparo é manual.
